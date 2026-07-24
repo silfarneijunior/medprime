@@ -1,0 +1,40 @@
+{
+  "contracts": [
+    {
+      "id": "GET /api/health",
+      "kind": "hono-route",
+      "method": "GET",
+      "sourcePath": "/api/health",
+      "nextRoutePath": "health",
+      "expectedFilePath": "apps/web/src/app/api/health/route.ts",
+      "evidence": "app.get('/api/health', (c) => {"
+    },
+    {
+      "id": "POST /api/trabalhe-conosco",
+      "kind": "hono-route",
+      "method": "POST",
+      "sourcePath": "/api/trabalhe-conosco",
+      "nextRoutePath": "trabalhe-conosco",
+      "expectedFilePath": "apps/web/src/app/api/trabalhe-conosco/route.ts",
+      "evidence": "app.post('/api/trabalhe-conosco', async (c) => {"
+    },
+    {
+      "id": "GET /api/curriculos/:filename",
+      "kind": "hono-route",
+      "method": "GET",
+      "sourcePath": "/api/curriculos/:filename",
+      "nextRoutePath": "curriculos/[filename]",
+      "expectedFilePath": "apps/web/src/app/api/curriculos/[filename]/route.ts",
+      "evidence": "app.get('/api/curriculos/:filename', async (c) => {"
+    },
+    {
+      "id": "POST /api/contato",
+      "kind": "hono-route",
+      "method": "POST",
+      "sourcePath": "/api/contato",
+      "nextRoutePath": "contato",
+      "expectedFilePath": "apps/web/src/app/api/contato/route.ts",
+      "evidence": "app.post('/api/contato', async (c) => {"
+    }
+  ]
+}
